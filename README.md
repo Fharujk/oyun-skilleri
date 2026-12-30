@@ -20,6 +20,7 @@ Bu depo, **Ceyling İngilizce öğretim oyunlarını** (ilkokul 2–4. sınıf, 
 | **[`skills/diorama-pixel/`](skills/diorama-pixel/)** | **50 KB İzometrik Piksel Minyatür** (2D Canvas) | Çok hızlı açılan tek dosyalık retro/piksel oda ve bahçe sahneleri. | [educlopez/diorama](https://github.com/educlopez/diorama) |
 | **[`skills/diorama-dither/`](skills/diorama-dither/)** | **Dither Dokulu Piksel Minyatür** (2D Canvas) | Baskı/kitap dokulu küçük piksel avlu ve mekanlar. | [educlopez/diorama](https://github.com/educlopez/diorama) |
 | **[`skills/line-art-animation/`](skills/line-art-animation/)** | **Canlı Mürekkep Çizimi & Gece/Gündüz** (SVG + TS) | Eylem fiilleri, saatler ve hava durumu (*Daily Routines, Actions, Weather*). | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) |
+| **[`skills/img2threejs/`](skills/img2threejs/)** | **Prosedürel Three.js 3D Modelleme** (Kod Tabanlı) | Tek bir referans görselden harici `.glb` olmadan, animasyona hazır `THREE.Group` 3D nesne/karakter modelleme. | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) |
 
 ### B. Ses, Telaffuz ve Oyun Mekaniği Skilleri
 
@@ -49,6 +50,7 @@ npx skills add Fharujk/oyun-skilleri --skill diorama
 npx skills add Fharujk/oyun-skilleri --skill diorama-worlds
 npx skills add Fharujk/oyun-skilleri --skill diorama-pixel
 npx skills add Fharujk/oyun-skilleri --skill line-art-animation
+npx skills add Fharujk/oyun-skilleri --skill img2threejs
 npx skills add Fharujk/oyun-skilleri --skill audiogen
 npx skills add Fharujk/oyun-skilleri --skill designing-mini-games
 npx skills add Fharujk/oyun-skilleri --skill maximizing-game-feel
@@ -64,6 +66,9 @@ npx skills add Fharujk/oyun-skilleri --skill maximizing-game-feel
 
 ## 3. İleride Bakabileceğimiz Ek Referans Skiller
 
+- **[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)** & **[emiliodominguez/threejs-skills](https://github.com/emiliodominguez/threejs-skills)** — Three.js geometri, materyal, ışık temelleri ve `.glb` model denetimi / optimizasyonu.
+- **[Nyxera0x/cutaway](https://github.com/Nyxera0x/cutaway)** — Bir görseli Three.js koduyla modelleyip etkileşimli parçalarına ayrılan (*exploded-view*) 3D nesneye çevirme.
+- **[vinhhien112/img2obj](https://github.com/vinhhien112/img2obj)** — Görselden eklemleri ayrılmış kod tabanlı Three.js nesne modelleme.
 - **[maximilianfeix/plinkfx](https://github.com/maximilianfeix/plinkfx)** — Hiç ses dosyası olmadan 2.9 KB Web Audio koduyla 300 adet CC0 oyun ses efekti.
 - **[StarKnightt/world-taste](https://github.com/StarKnightt/world-taste)** — Three.js / WebGPU 3D dünyalar için sanat yönetimi ve otomatik ekran görüntüsü kalite kontrolü.
 - **[gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** — `phaser-core`, `visual-novel` (seçimli İngilizce diyalog hikayeleri), `game-ui-ux`.
