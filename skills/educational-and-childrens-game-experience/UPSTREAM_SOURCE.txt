@@ -1,0 +1,3 @@
+Kaynak: https://github.com/peterbamuhigire/design-system-skills (skills/15-game-visual-experience/educational-and-childrens-game-experience)
+Commit: 1be172c
+Lisans: MIT (LICENSE-MIT.txt)

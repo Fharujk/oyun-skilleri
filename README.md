@@ -36,6 +36,27 @@ Bu depo, **Ceyling İngilizce öğretim oyunlarını** (ilkokul 2–4. sınıf, 
 
 > **Tam Koleksiyon Yedeği:** `abagames/agentic-gamedev-skills` deposundaki diğer tüm 37 alt skill eksiksiz olarak [`collections/abagames-agentic-gamedev-skills/`](collections/abagames-agentic-gamedev-skills/) altında arşivlenmiştir.
 
+### C. Eğitsel Tasarım ve Öğrenme Bilimi Skilleri
+
+| Klasör | Kategori | Ceyling'de Ne İşe Yarar? | Orijinal Kaynak / Lisans |
+| :--- | :--- | :--- | :--- |
+| **[`skills/educational-and-childrens-game-experience/`](skills/educational-and-childrens-game-experience/)** | **Çocuk ve Öğrenen Oyun Deneyimi** | Yaşa uygun anlaşılırlık, öğrenme geri bildirimini ayırma, güvenlik, durma işaretleri, öğretmen/veli ihtiyacı, bağımlılık yapmayan motivasyon. **Her yeni oyundan önce oku.** | [peterbamuhigire/design-system-skills](https://github.com/peterbamuhigire/design-system-skills) · MIT |
+| **[`skills/education-learning-science/`](skills/education-learning-science/)** | **Öğrenme Bilimi (15 skill)** | Soru sıklığı (aralıklı tekrar), hatırlama pratiği, ipucu basamakları, geri bildirim kalitesi, kelime seviyelendirme ve cümle kalıbı iskeleleri (EAL). | [GarethManning/education-agent-skills](https://github.com/GarethManning/education-agent-skills) · CC BY-SA 4.0 |
+
+> **Not (lisanssız):** [`mulosbron/gamification-toolkit`](https://github.com/mulosbron/gamification-toolkit) (masa/kart oyunu ve ödül eğrisi tasarımı) depoda açık bir lisans dosyası olmadığı için buraya kopyalanmadı; yalnızca bağlantı olarak tutulur.
+
+### Hangi İş İçin Hangi Skill?
+
+| İş | Önce bunlar |
+| :--- | :--- |
+| Yeni oyun fikri / kuralları | `educational-and-childrens-game-experience` → `designing-mini-games` |
+| Soru zorluğu, ipucu, tekrar sıklığı | `adaptive-hint-sequence-designer`, `progressive-hint-ladder`, `spaced-practice-scheduler` |
+| Kelime seviyesi ve cümle kalıbı | `vocabulary-tiering-tool`, `academic-language-sentence-frame-generator` |
+| Görünüm | `papercraft` / `claymation` / `diorama` → `directing-game-visuals` |
+| Oyun hissi ve animasyon | `maximizing-game-feel` |
+| Ses ve telaffuz | `audiogen` |
+| Bitirmeden önce kontrol | `auditing-game-screen-readability` |
+
 ---
 
 ## 2. Bilgisayara veya AI Editöre Nasıl Kurulur?
