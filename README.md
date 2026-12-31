@@ -34,7 +34,22 @@ Bu depo, **Ceyling İngilizce öğretim oyunlarını** (ilkokul 2–4. sınıf, 
 | **[`skills/developing-with-crisp-game-lib/`](skills/developing-with-crisp-game-lib/)** | **Hızlı Web Mini-Oyunları** | Tek tuşlu küçük tarayıcı arcade/kelime yakalama oyunları. | [abagames/agentic-gamedev-skills](https://github.com/abagames/agentic-gamedev-skills) |
 | **[`skills/building-era-authentic-game-audio/`](skills/building-era-authentic-game-audio/)** | **Prosedürel Oyun Müziği** | Kodla üretilen hafif oyun müzikleri ve ödül jingle'ları. | [abagames/agentic-gamedev-skills](https://github.com/abagames/agentic-gamedev-skills) |
 
-> **Tam Koleksiyon Yedeği:** `abagames/agentic-gamedev-skills` deposundaki diğer tüm 37 alt skill eksiksiz olarak [`collections/abagames-agentic-gamedev-skills/`](collections/abagames-agentic-gamedev-skills/) altında arşivlenmiştir.
+### C. Hikaye Videosu ve Three.js Skilleri
+
+Ceyling İngilizce hikaye videolarını (sahne → karakter hareketi → kurgu → MP4) üretmek için eklenen skiller. Görünüm için yukarıdaki **papercraft** / **claymation** ile birlikte kullanılır; anlatım ve müzik için **audiogen** veya ElevenLabs.
+
+| Klasör | Görevi | Hikaye videosunda ne işe yarar? | Orijinal Kaynak |
+| :--- | :--- | :--- | :--- |
+| **[`skills/threejs-animation/`](skills/threejs-animation/)** | **Karakter Animasyonu** | Keyframe, iskelet ve morph animasyonu; karakterlerin yürümesi, şaşırması, el sallaması. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) (MIT) |
+| **[`skills/threejs-fundamentals/`](skills/threejs-fundamentals/)** | **Three.js Temelleri** | Sahne, kamera, ışık döngüsü ve nesne hiyerarşisi kurulumu. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) (MIT) |
+| **[`skills/theatre-js/`](skills/theatre-js/)** | **Zaman Çizelgesi / Kurgu** | Sahne sahne keyframe kurgusu: "kamera yaklaşsın, sonra ayı dönsün". | [noklip-io/agent-skills](https://github.com/noklip-io/agent-skills) (MIT) |
+| **[`skills/hyperframes/`](skills/hyperframes/)** | **HTML → Video** | HTML/Three.js sahnelerini kare kare deterministik videoya çevirme; altyazı, başlık kartı, dikey klip. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (Apache-2.0) |
+| **[`skills/frame-capture/`](skills/frame-capture/)** | **Akıcı Video Kaydı** | Herhangi bir sayfayı sanal saatle 60 fps kusursuz MP4 olarak kaydetme. | [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) (MIT) |
+| **[`skills/threejs-scene/`](skills/threejs-scene/)** | **Kodla 3D Sahne** | Model dosyası olmadan ev, orman, araç gibi sahneleri kodla kurma; ışık ve kamera uçuşları. | [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) (MIT) |
+| **[`skills/motion-assets/`](skills/motion-assets/)** | **AI Görsel/Video Planlama** | Tüm görsellerde tek stil, prompt ve maliyet planı, bağlanan klipler için başlangıç/bitiş kareleri. | [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) (MIT) |
+| **[`skills/threejs-cinematic-scenes/`](skills/threejs-cinematic-scenes/)** | **Görselden Sinematik Sahne** | Bir görseli (ör. Gemini sahnesi) kamera hareketli, ışıklı sinematik Three.js sahnesine çevirme. | [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) (MIT) |
+
+> **Tam Koleksiyon Yedekleri:** `abagames/agentic-gamedev-skills` deposundaki diğer tüm 37 alt skill eksiksiz olarak [`collections/abagames-agentic-gamedev-skills/`](collections/abagames-agentic-gamedev-skills/) altında, `CloudAI-X/threejs-skills` deposundaki 18 Three.js skilli de [`collections/cloudai-x-threejs-skills/`](collections/cloudai-x-threejs-skills/) altında arşivlenmiştir.
 
 ---
 
@@ -54,6 +69,11 @@ npx skills add Fharujk/oyun-skilleri --skill img2threejs
 npx skills add Fharujk/oyun-skilleri --skill audiogen
 npx skills add Fharujk/oyun-skilleri --skill designing-mini-games
 npx skills add Fharujk/oyun-skilleri --skill maximizing-game-feel
+npx skills add Fharujk/oyun-skilleri --skill threejs-animation
+npx skills add Fharujk/oyun-skilleri --skill theatre-js
+npx skills add Fharujk/oyun-skilleri --skill hyperframes
+npx skills add Fharujk/oyun-skilleri --skill frame-capture
+npx skills add Fharujk/oyun-skilleri --skill threejs-cinematic-scenes
 ```
 
 ### Yöntem B — Klasör Kopyalayarak (Manuel / Çevrimdışı)
@@ -66,7 +86,7 @@ npx skills add Fharujk/oyun-skilleri --skill maximizing-game-feel
 
 ## 3. İleride Bakabileceğimiz Ek Referans Skiller
 
-- **[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)** & **[emiliodominguez/threejs-skills](https://github.com/emiliodominguez/threejs-skills)** — Three.js geometri, materyal, ışık temelleri ve `.glb` model denetimi / optimizasyonu.
+- **[emiliodominguez/threejs-skills](https://github.com/emiliodominguez/threejs-skills)** — Three.js geometri, materyal, ışık temelleri ve `.glb` model denetimi / optimizasyonu.
 - **[Nyxera0x/cutaway](https://github.com/Nyxera0x/cutaway)** — Bir görseli Three.js koduyla modelleyip etkileşimli parçalarına ayrılan (*exploded-view*) 3D nesneye çevirme.
 - **[vinhhien112/img2obj](https://github.com/vinhhien112/img2obj)** — Görselden eklemleri ayrılmış kod tabanlı Three.js nesne modelleme.
 - **[maximilianfeix/plinkfx](https://github.com/maximilianfeix/plinkfx)** — Hiç ses dosyası olmadan 2.9 KB Web Audio koduyla 300 adet CC0 oyun ses efekti.
