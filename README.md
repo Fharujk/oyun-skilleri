@@ -21,6 +21,9 @@ Bu depo, **Ceyling İngilizce öğretim oyunlarını** (ilkokul 2–4. sınıf, 
 | **[`skills/diorama-dither/`](skills/diorama-dither/)** | **Dither Dokulu Piksel Minyatür** (2D Canvas) | Baskı/kitap dokulu küçük piksel avlu ve mekanlar. | [educlopez/diorama](https://github.com/educlopez/diorama) |
 | **[`skills/line-art-animation/`](skills/line-art-animation/)** | **Canlı Mürekkep Çizimi & Gece/Gündüz** (SVG + TS) | Eylem fiilleri, saatler ve hava durumu (*Daily Routines, Actions, Weather*). | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) |
 | **[`skills/img2threejs/`](skills/img2threejs/)** | **Prosedürel Three.js 3D Modelleme** (Kod Tabanlı) | Tek bir referans görselden harici `.glb` olmadan, animasyona hazır `THREE.Group` 3D nesne/karakter modelleme. | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) |
+| **[`skills/needle-felt/`](skills/needle-felt/)** | **Keçe (Yün) / Stop-Motion** (Three.js) | Yumuşacık keçe hayvanlar ve sahneler. Denendi: *Woolly Workshop* (hayvan tamirhanesi). Tablette canlı 3D değil, önceden çekilmiş fotoğraf kullanılmalı. | [nishida-s-08/needle-felt](https://github.com/nishida-s-08/needle-felt) |
+| **[`skills/shadow-puppetry/`](skills/shadow-puppetry/)** | **Gölge Tiyatrosu** (2D Canvas) | Gölgeden tahmin oyunları (*Who is it? Animals, Jobs*). | [costacx/shadow-puppetry](https://github.com/costacx/shadow-puppetry) |
+| **[`skills/chalkboard/`](skills/chalkboard/)** | **Tebeşir & Kara Tahta** (2D Canvas) | Çizgi çizgi beliren resimden kelime tahmini (*What is it?*). | [costacx/chalkboard](https://github.com/costacx/chalkboard) |
 
 ### B. Ses, Telaffuz ve Oyun Mekaniği Skilleri
 
@@ -51,6 +54,9 @@ npx skills add Fharujk/oyun-skilleri --skill diorama-worlds
 npx skills add Fharujk/oyun-skilleri --skill diorama-pixel
 npx skills add Fharujk/oyun-skilleri --skill line-art-animation
 npx skills add Fharujk/oyun-skilleri --skill img2threejs
+npx skills add Fharujk/oyun-skilleri --skill needle-felt
+npx skills add Fharujk/oyun-skilleri --skill shadow-puppetry
+npx skills add Fharujk/oyun-skilleri --skill chalkboard
 npx skills add Fharujk/oyun-skilleri --skill audiogen
 npx skills add Fharujk/oyun-skilleri --skill designing-mini-games
 npx skills add Fharujk/oyun-skilleri --skill maximizing-game-feel
