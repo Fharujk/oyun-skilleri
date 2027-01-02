@@ -1,0 +1,1 @@
+Upstream: https://github.com/gamedev-skills/awesome-gamedev-agent-skills @ 87a50afff22be42be0deb8f60c85fac1189794e4 (Apache-2.0)

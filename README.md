@@ -39,6 +39,8 @@ Bu depo, **Ceyling İngilizce öğretim oyunlarını** (ilkokul 2–4. sınıf, 
 
 > **Tam Koleksiyon Yedeği:** `abagames/agentic-gamedev-skills` deposundaki diğer tüm 37 alt skill eksiksiz olarak [`collections/abagames-agentic-gamedev-skills/`](collections/abagames-agentic-gamedev-skills/) altında arşivlenmiştir.
 
+> **Oyun Geliştirme Koleksiyonu (82 skill):** [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) deposu (Apache-2.0) [`collections/awesome-gamedev-agent-skills/`](collections/awesome-gamedev-agent-skills/) altında arşivlenmiştir. Ceyling için en işe yarayanlar: `skills/web-engines/` (Phaser, PixiJS, three.js, web-game-playtest) ve `skills/disciplines/` (game-feel, game-ui-ux, audio-design, create-game-assets). Önce `router` skilli yüklenir; proje türüne göre doğru skilli o seçer.
+
 ---
 
 ## 2. Bilgisayara veya AI Editöre Nasıl Kurulur?
